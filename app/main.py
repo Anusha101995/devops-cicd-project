@@ -1,6 +1,10 @@
-def main():
-    print("Hello from AWS Python Project!")
+from flask import Flask
 
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Hello from AWS Docker CI/CD Project!"
 
 if __name__ == "__main__":
-    main()
+    app.run(host="0.0.0.0", port=8000)
