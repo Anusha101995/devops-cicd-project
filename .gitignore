@@ -1,4 +1,4 @@
+minikube-linux-amd64
+*.pem
 venv/
 __pycache__/
-*.pyc
-.env
