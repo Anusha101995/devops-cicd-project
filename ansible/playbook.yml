@@ -1,0 +1,16 @@
+---
+- name: Install Python and Git
+  hosts: web
+  become: yes
+
+  tasks:
+    - name: Install Python3
+      apt:
+        name: python3
+        state: present
+        update_cache: yes
+
+    - name: Install Git
+      apt:
+        name: git
+        state: present

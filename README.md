@@ -1,7 +1,34 @@
-# DevOps CI/CD Project
+# DevOps CI/CD Project for Python Application
 
-This repository contains:
+## Project Overview
 
-- Terraform Infrastructure Code
-- Ansible Automation Code
-- CI/CD Project Files
+This project demonstrates a complete DevOps CI/CD workflow for a Python application using:
+
+- Git & GitHub
+- Terraform
+- Ansible
+- Docker
+- Kubernetes
+- Jenkins
+
+---
+
+## Project Structure
+
+```text
+devops-cicd-project/
+│
+├── ansible/
+│   ├── inventory
+│   └── playbook.yml
+│
+├── terraform/
+│   ├── main.tf
+│   ├── variables.tf
+│   └── output.tf
+│
+├── Dockerfile
+├── deployment.yaml
+├── service.yaml
+├── requirements.txt
+└── README.md
